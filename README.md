@@ -1,5 +1,7 @@
 # Terraform Lab
 
+[![Main CI](https://github.com/seyfullahbilgic/terraform-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/seyfullahbilgic/terraform-lab/actions/workflows/ci.yml?query=branch%3Amain)
+
 Practice providers, typed and validated variables, a reusable module, outputs, local state, and saved plans. The only managed resource is a JSON file produced by the HashiCorp local provider.
 
 ## Walkthrough
@@ -28,3 +30,7 @@ Commit the provider lock file. Treat state and plans as sensitive even when outp
 Run `bash tests/local.sh` with Terraform and jq. It uses a temporary directory and verifies plan contents, local apply, state, output, idempotency and cleanup.
 
 [Maintainer website](https://seyfullahbilgic.com)
+
+## License
+
+[Apache License 2.0](LICENSE)
